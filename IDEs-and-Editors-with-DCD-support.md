@@ -9,3 +9,4 @@
 * [Zeus IDE](http://www.zeusedit.com/phpBB3/viewtopic.php?t=7020)
 * [Coedit](https://github.com/BBasile/Coedit/)
 * [Dlang IDE](https://github.com/buggins/dlangide)
+* [QT Creator](https://github.com/Groterik/qtcreator-dlangeditor)
