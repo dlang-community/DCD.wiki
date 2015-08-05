@@ -1,0 +1,11 @@
+# Editors
+* [Textadept](https://github.com/Hackerpilot/textadept-d) - Maintained by the author of DCD
+* [Vim](https://github.com/idanarye/vim-dutyl/)
+* [Emacs](https://github.com/atilaneves/ac-dcd)
+* [Sublime Text](https://github.com/yazd/DKit/)
+* [Atom](https://github.com/Vild/atomize-d)
+
+# IDEs
+* [Zeus IDE](http://www.zeusedit.com/phpBB3/viewtopic.php?t=7020)
+* [Coedit](https://github.com/BBasile/Coedit/)
+* [Dlang IDE](https://github.com/buggins/dlangide)
