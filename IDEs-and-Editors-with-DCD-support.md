@@ -1,7 +1,8 @@
 # Editors
 * [Textadept](https://github.com/Hackerpilot/textadept-d) - Maintained by the author of DCD
 * [Vim](https://github.com/idanarye/vim-dutyl/)
-* [Emacs](https://github.com/atilaneves/ac-dcd)
+* [Emacs(auto-complete-mode)](https://github.com/atilaneves/ac-dcd)
+* [Emacs(company-mode)](https://github.com/tsukimizake/company-dcd)
 * [Sublime Text](https://github.com/yazd/DKit/)
 * [Atom](https://github.com/Vild/atomize-d)
 * [Kate](http://kate-editor.org) - lumen plugin
