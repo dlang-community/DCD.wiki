@@ -13,3 +13,4 @@
 * [Dlang IDE](https://github.com/buggins/dlangide)
 * [QT Creator](https://github.com/Groterik/qtcreator-dlangeditor)
 * [KDevelop](https://www.kdevelop.org) - lumen plugin
+* [IntelliJ IDEA](https://www.jetbrains.com/idea/) - [DLanguage plugin](https://github.com/kingsleyh/DLanguage)
