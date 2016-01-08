@@ -6,6 +6,7 @@
 * [Sublime Text](https://github.com/yazd/DKit/)
 * [Atom](https://github.com/Pure-D/atomize-d)
 * [Kate](http://kate-editor.org) - lumen plugin
+* [Visual Studio Code](https://github.com/Pure-D/code-d)
 
 # IDEs
 * [Zeus IDE](http://www.zeusedit.com/phpBB3/viewtopic.php?t=7020)
